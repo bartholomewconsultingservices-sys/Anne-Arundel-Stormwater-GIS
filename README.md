@@ -1,4 +1,4 @@
-# Anne Arundel County Stormwater Infrastructure Management System (SIMS)
+# Anne Arundel County — Stormwater Infrastructure & Watershed Management System
 
 ### Bartholomew Consulting Services (BCS)
 
@@ -7,6 +7,8 @@
 The Stormwater Infrastructure Management System (SIMS) is an independent geospatial software development and data engineering project designed to demonstrate modern enterprise GIS capabilities through the visualization, management, integration, and analysis of stormwater infrastructure data within Anne Arundel County, Maryland.
 
 The project leverages publicly available geospatial datasets, enterprise database technologies, web application development frameworks, and automated data processing workflows to simulate a municipal infrastructure management solution.
+
+I am looking into purchasing property in Anne Arundel county..... add more here, discussing the personal relevance of this projects origins.  
 
 ## Project Objectives
 
@@ -19,6 +21,31 @@ The project leverages publicly available geospatial datasets, enterprise databas
 - Develop infrastructure reporting and analytics capabilities.
 - Explore enterprise GIS administration and cloud deployment.
 - Demonstrate scalable geospatial data engineering practices.
+
+- I want the application to eventually answer five fundamental questions.
+01
+Where does stormwater originate?
+Analyze rainfall, impervious surfaces, land cover and development density.
+
+
+02
+How does stormwater travel?
+Analyze stormwater pipes, drainage inlets, elevation and natural streams.
+
+
+03
+Where is stormwater stored and treated?
+Identify detention ponds, retention ponds, wetlands and other management facilities.
+
+
+04
+Where does stormwater discharge?
+Identify outfalls, receiving streams, rivers and downstream watersheds.
+
+
+05
+What is the potential environmental impact?
+Analyze runoff volumes, flood exposure, water quality and infrastructure capacity.
 
 ## Technology Stack
 

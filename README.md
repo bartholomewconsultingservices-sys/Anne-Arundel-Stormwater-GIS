@@ -100,9 +100,9 @@ Infrastructure Visualization and Reporting
 
 ## Application Features
 
-- [ ] Interactive GIS web map
-- [ ] Stormwater infrastructure visualization
-- [ ] Feature identification and attribute pop-ups
+- [x ] Interactive GIS web map
+- [x ] Stormwater infrastructure visualization
+- [x ] Feature identification and attribute pop-ups
 - [ ] Infrastructure asset search
 - [ ] Layer visibility controls
 - [ ] Attribute and spatial filtering

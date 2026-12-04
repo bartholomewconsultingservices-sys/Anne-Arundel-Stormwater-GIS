@@ -1,7 +1,4 @@
-
-
 import { useEffect, useRef } from "react";
-
 import Map from "@arcgis/core/Map.js";
 import MapView from "@arcgis/core/views/MapView.js";
 import FeatureLayer from "@arcgis/core/layers/FeatureLayer.js";
@@ -12,18 +9,14 @@ import Legend from "@arcgis/core/widgets/Legend.js";
 import "@arcgis/core/assets/esri/themes/light/main.css";
 import "./App.css";
 
-// ==========================================
-// ANNE ARUNDEL COUNTY REST API ENDPOINTS
-// ==========================================
+import { API_ENDPOINTS } from "./config/apiEndpoints";
 
-const BASE_URL =
-  "https://gis.aacounty.org/arcgis/rest/services/OpenData";
+import {
+  MAP_CONFIG,
+  WIDGET_POSITIONS,
+  APP_CONFIG
+} from "./config/mapConfig";
 
-const ENVIRONMENT_URL =
-  `${BASE_URL}/Environment_OpenData/FeatureServer`;
-
-const STORMWATER_URL =
-  `${BASE_URL}/Utility_Stormwater_OpenData/MapServer`;
 
 // ==========================================
 // MAIN APPLICATION
@@ -40,7 +33,7 @@ function App() {
     // ======================================
 
     const stormPipes = new FeatureLayer({
-      url: `${STORMWATER_URL}/5`,
+      url: `API_ENDPOINTS.stormPipes`,
       title: "Stormwater Pipes",
       visible: true,
       minScale: 0,
@@ -82,7 +75,7 @@ function App() {
     // ======================================
 
     const bmpPolygons = new FeatureLayer({
-      url: `${ENVIRONMENT_URL}/36`,
+       url: API_ENDPOINTS.bmpPolygons,
       title: "Restoration BMP Polygons",
       visible: false,
       minScale: 0,
@@ -102,7 +95,7 @@ function App() {
     });
 
     const bmpPoints = new FeatureLayer({
-      url: `${ENVIRONMENT_URL}/35`,
+      url: API_ENDPOINTS.bmpPoints,
       title: "Restoration BMP Points",
       visible: false,
       minScale: 0,
@@ -127,7 +120,7 @@ function App() {
     // ======================================
 
     const streams = new FeatureLayer({
-      url: `${ENVIRONMENT_URL}/9`,
+     url: API_ENDPOINTS.streams,
       title: "Streams and Creeks",
       visible: false,
       minScale: 0,
@@ -148,7 +141,7 @@ function App() {
     // ======================================
 
     const openWater = new FeatureLayer({
-      url: `${ENVIRONMENT_URL}/8`,
+      url: API_ENDPOINTS.openWater,
       title: "Open Water",
       visible: false,
       minScale: 0,
@@ -172,7 +165,7 @@ function App() {
     // ======================================
 
     const watersheds = new FeatureLayer({
-      url: `${ENVIRONMENT_URL}/10`,
+      url: API_ENDPOINTS.watersheds,
       title: "Watershed Boundaries",
       visible: false,
       minScale: 0,
@@ -196,7 +189,7 @@ function App() {
     // ======================================
 
     const subwatersheds = new FeatureLayer({
-      url: `${ENVIRONMENT_URL}/43`,
+      url: API_ENDPOINTS.subwatersheds,
       title: "Subwatershed Boundaries",
       visible: false,
       minScale: 0,
@@ -251,7 +244,7 @@ function App() {
     // ======================================
 
     const map = new Map({
-      basemap: "gray-vector",
+      basemap: MAP_CONFIG.basemap,
       layers: [
         hydrologyGroup,
         managementGroup,
@@ -260,16 +253,17 @@ function App() {
     });
 
     // ======================================
-    // 9. CREATE THE MAP VIEW
+    // 9. CREATE THE MAP VIEW - via the mapConfig file properties settings
     // ======================================
 
-    const view = new MapView({
-      container: mapRef.current,
-      map: map,
-      center: [-76.55, 39.02],
-      zoom: 15,
-      popupEnabled: true
-    });
+      const view = new MapView({
+        container: mapRef.current,
+        map: map,
+        center: MAP_CONFIG.center,
+        zoom: MAP_CONFIG.zoom,
+        popupEnabled: MAP_CONFIG.popupEnabled
+      });
+
 
     // ======================================
     // 10. MAP WIDGETS
@@ -283,8 +277,8 @@ function App() {
       view: view
     });
 
-    view.ui.add(layerList, "top-right");
-    view.ui.add(legend, "bottom-left");
+   view.ui.add(layerList, WIDGET_POSITIONS.layerList);
+   view.ui.add(legend, WIDGET_POSITIONS.legend);
 
     // ======================================
     // 11. VERIFY REST API CONNECTIONS
@@ -343,21 +337,21 @@ function App() {
   // APPLICATION USER INTERFACE
   // ========================================
 
-  return (
-    <div className="application">
-      <header>
-        <h1>
-          Stormwater Infrastructure & Watershed Management System
-        </h1>
 
-        <p>
-          Anne Arundel County | Bartholomew Consulting Services
-        </p>
-      </header>
+return (
+  <div className="application">
+    <header>
+      <h1>{APP_CONFIG.title}</h1>
+      <p>{APP_CONFIG.subtitle}</p>
+    </header>
 
-      <div ref={mapRef} className="map-container" />
-    </div>
-  );
+    <div
+      ref={mapRef}
+      className="map-container"
+    />
+  </div>
+);
+
 }
 
 export default App;

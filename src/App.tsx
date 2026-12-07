@@ -1,15 +1,8 @@
 import { useEffect, useRef } from "react";
 import Map from "@arcgis/core/Map.js";
 import MapView from "@arcgis/core/views/MapView.js";
-import FeatureLayer from "@arcgis/core/layers/FeatureLayer.js";
-import GroupLayer from "@arcgis/core/layers/GroupLayer.js";
 import LayerList from "@arcgis/core/widgets/LayerList.js";
 import Legend from "@arcgis/core/widgets/Legend.js";
-
-import "@arcgis/core/assets/esri/themes/light/main.css";
-import "./App.css";
-
-import { API_ENDPOINTS } from "./config/apiEndpoints";
 
 import {
   MAP_CONFIG,
@@ -17,234 +10,39 @@ import {
   APP_CONFIG
 } from "./config/mapConfig";
 
+import { createLayerGroups } from "./layers/layerGroups";
+
+import "@arcgis/core/assets/esri/themes/light/main.css";
+import "./App.css";
 
 // ==========================================
-// MAIN APPLICATION
+// BCS STORMWATER GIS APPLICATION
 // ==========================================
 
 function App() {
+
   const mapRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+
     if (!mapRef.current) return;
 
-    // ======================================
-    // 1. STORMWATER PIPES
-    // ======================================
+    let disposed = false;
 
-    const stormPipes = new FeatureLayer({
-      url: `API_ENDPOINTS.stormPipes`,
-      title: "Stormwater Pipes",
-      visible: true,
-      minScale: 0,
-      maxScale: 0,
-      outFields: ["*"],
+    // Create GIS layers and thematic groups
 
-      renderer: {
-        type: "simple",
-        symbol: {
-          type: "simple-line",
-          color: "#0077FF",
-          width: 2.5
-        }
-      },
+    const {
+      infrastructureGroup,
+      managementGroup,
+      hydrologyGroup,
+      allLayers
+    } = createLayerGroups();
 
-      popupTemplate: {
-        title: "Stormwater Pipe: {NAME_NUMBER}",
-        content: [
-          {
-            type: "fields",
-            fieldInfos: [
-              { fieldName: "FEATURE_ID", label: "Asset ID" },
-              { fieldName: "MATERIAL", label: "Pipe Material" },
-              { fieldName: "LENGTH", label: "Pipe Length" },
-              { fieldName: "STREET", label: "Street" },
-              { fieldName: "CITY", label: "City" },
-              {
-                fieldName: "INSTALLATION_YEAR",
-                label: "Installation Year"
-              }
-            ]
-          }
-        ]
-      }
-    });
-
-    // ======================================
-    // 2. STORMWATER MANAGEMENT FACILITIES
-    // ======================================
-
-    const bmpPolygons = new FeatureLayer({
-       url: API_ENDPOINTS.bmpPolygons,
-      title: "Restoration BMP Polygons",
-      visible: false,
-      minScale: 0,
-      outFields: ["*"],
-
-      renderer: {
-        type: "simple",
-        symbol: {
-          type: "simple-fill",
-          color: [147, 51, 234, 0.25],
-          outline: {
-            color: "#9333EA",
-            width: 1.5
-          }
-        }
-      }
-    });
-
-    const bmpPoints = new FeatureLayer({
-      url: API_ENDPOINTS.bmpPoints,
-      title: "Restoration BMP Points",
-      visible: false,
-      minScale: 0,
-      outFields: ["*"],
-
-      renderer: {
-        type: "simple",
-        symbol: {
-          type: "simple-marker",
-          color: "#9333EA",
-          size: 8,
-          outline: {
-            color: "#FFFFFF",
-            width: 1
-          }
-        }
-      }
-    });
-
-    // ======================================
-    // 3. STREAMS AND CREEKS
-    // ======================================
-
-    const streams = new FeatureLayer({
-     url: API_ENDPOINTS.streams,
-      title: "Streams and Creeks",
-      visible: false,
-      minScale: 0,
-      outFields: ["*"],
-
-      renderer: {
-        type: "simple",
-        symbol: {
-          type: "simple-line",
-          color: "#0891B2",
-          width: 2
-        }
-      }
-    });
-
-    // ======================================
-    // 4. OPEN WATER
-    // ======================================
-
-    const openWater = new FeatureLayer({
-      url: API_ENDPOINTS.openWater,
-      title: "Open Water",
-      visible: false,
-      minScale: 0,
-      outFields: ["*"],
-
-      renderer: {
-        type: "simple",
-        symbol: {
-          type: "simple-fill",
-          color: [96, 165, 250, 0.5],
-          outline: {
-            color: "#2563EB",
-            width: 1
-          }
-        }
-      }
-    });
-
-    // ======================================
-    // 5. WATERSHEDS
-    // ======================================
-
-    const watersheds = new FeatureLayer({
-      url: API_ENDPOINTS.watersheds,
-      title: "Watershed Boundaries",
-      visible: false,
-      minScale: 0,
-      outFields: ["*"],
-
-      renderer: {
-        type: "simple",
-        symbol: {
-          type: "simple-fill",
-          color: [161, 98, 7, 0.05],
-          outline: {
-            color: "#A16207",
-            width: 2
-          }
-        }
-      }
-    });
-
-    // ======================================
-    // 6. SUBWATERSHEDS
-    // ======================================
-
-    const subwatersheds = new FeatureLayer({
-      url: API_ENDPOINTS.subwatersheds,
-      title: "Subwatershed Boundaries",
-      visible: false,
-      minScale: 0,
-      outFields: ["*"],
-
-      renderer: {
-        type: "simple",
-        symbol: {
-          type: "simple-fill",
-          color: [22, 163, 74, 0.05],
-          outline: {
-            color: "#16A34A",
-            width: 1.5,
-            style: "dash"
-          }
-        }
-      }
-    });
-
-    // ======================================
-    // 7. ORGANIZE LAYERS INTO GROUPS
-    // ======================================
-
-    const infrastructureGroup = new GroupLayer({
-      title: "Stormwater Infrastructure",
-      visible: true,
-      visibilityMode: "independent",
-      layers: [stormPipes]
-    });
-
-    const managementGroup = new GroupLayer({
-      title: "Stormwater Management",
-      visible: true,
-      visibilityMode: "independent",
-      layers: [bmpPolygons, bmpPoints]
-    });
-
-    const hydrologyGroup = new GroupLayer({
-      title: "Hydrology & Watersheds",
-      visible: true,
-      visibilityMode: "independent",
-      layers: [
-        watersheds,
-        subwatersheds,
-        openWater,
-        streams
-      ]
-    });
-
-    // ======================================
-    // 8. CREATE THE MAP
-    // ======================================
+    // Create map
 
     const map = new Map({
       basemap: MAP_CONFIG.basemap,
+
       layers: [
         hydrologyGroup,
         managementGroup,
@@ -252,22 +50,17 @@ function App() {
       ]
     });
 
-    // ======================================
-    // 9. CREATE THE MAP VIEW - via the mapConfig file properties settings
-    // ======================================
+    // Create map view
 
-      const view = new MapView({
-        container: mapRef.current,
-        map: map,
-        center: MAP_CONFIG.center,
-        zoom: MAP_CONFIG.zoom,
-        popupEnabled: MAP_CONFIG.popupEnabled
-      });
+    const view = new MapView({
+      container: mapRef.current,
+      map: map,
+      center: MAP_CONFIG.center,
+      zoom: MAP_CONFIG.zoom,
+      popupEnabled: MAP_CONFIG.popupEnabled
+    });
 
-
-    // ======================================
-    // 10. MAP WIDGETS
-    // ======================================
+    // Create widgets
 
     const layerList = new LayerList({
       view: view
@@ -277,81 +70,87 @@ function App() {
       view: view
     });
 
-   view.ui.add(layerList, WIDGET_POSITIONS.layerList);
-   view.ui.add(legend, WIDGET_POSITIONS.legend);
+    view.ui.add(
+      layerList,
+      WIDGET_POSITIONS.layerList
+    );
 
-    // ======================================
-    // 11. VERIFY REST API CONNECTIONS
-    // ======================================
+    view.ui.add(
+      legend,
+      WIDGET_POSITIONS.legend
+    );
 
-    const allLayers = [
-      stormPipes,
-      bmpPolygons,
-      bmpPoints,
-      streams,
-      openWater,
-      watersheds,
-      subwatersheds
-    ];
+    // Verify GIS REST API connections
 
     allLayers.forEach((layer) => {
-      layer.load()
-        .then(async () => {
-          if (view.destroyed) return;
 
-          // Generate pop-ups from the service schema
-          // when a custom pop-up has not been defined.
+      layer.load()
+
+        .then(async () => {
+
+          if (disposed) return;
 
           if (!layer.popupTemplate) {
             layer.popupTemplate =
               layer.createPopupTemplate();
           }
 
-          console.log(`${layer.title} loaded successfully`);
-
-          const count = await layer.queryFeatureCount({
-            where: "1=1"
-          });
-
-          console.log(`${layer.title}: ${count} records`);
-        })
-        .catch((error) => {
-          console.error(
-            `Error loading ${layer.title}:`,
-            error
+          console.log(
+            `${layer.title} loaded successfully`
           );
+
+          const count =
+            await layer.queryFeatureCount({
+              where: "1=1"
+            });
+
+          if (!disposed) {
+            console.log(
+              `${layer.title}: ${count} records`
+            );
+          }
+
+        })
+
+        .catch((error) => {
+
+          if (!disposed) {
+            console.error(
+              `Error loading ${layer.title}:`,
+              error
+            );
+          }
+
         });
+
     });
 
-    // ======================================
-    // 12. CLEANUP
-    // ======================================
+    // Clean up map when component unmounts
 
     return () => {
+      disposed = true;
       view.destroy();
     };
 
   }, []);
 
-  // ========================================
-  // APPLICATION USER INTERFACE
-  // ========================================
+  // Application user interface
 
+  return (
+    <div className="application">
 
-return (
-  <div className="application">
-    <header>
-      <h1>{APP_CONFIG.title}</h1>
-      <p>{APP_CONFIG.subtitle}</p>
-    </header>
+      <header>
+        <h1>{APP_CONFIG.title}</h1>
+        <p>{APP_CONFIG.subtitle}</p>
+      </header>
 
-    <div
-      ref={mapRef}
-      className="map-container"
-    />
-  </div>
-);
+      <div
+        ref={mapRef}
+        className="map-container"
+      />
 
+    </div>
+  );
 }
 
 export default App;

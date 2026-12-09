@@ -69,3 +69,9 @@ WHERE NOT EXISTS
 );
 
 GO
+
+
+SELECT
+    WatershedName,
+    SpatialGeometry
+FROM dbo.Watersheds_Test;

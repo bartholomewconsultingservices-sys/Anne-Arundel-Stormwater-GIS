@@ -1,80 +1,5 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-=======
 # Anne Arundel County — Stormwater Infrastructure & Watershed Management System
 
 ### Bartholomew Consulting Services (BCS)
@@ -98,30 +23,28 @@ I am looking into purchasing property in Anne Arundel county..... add more here,
 - Develop infrastructure reporting and analytics capabilities.
 - Explore enterprise GIS administration and cloud deployment.
 - Demonstrate scalable geospatial data engineering practices.
+- 
 
-- I want the application to eventually answer five fundamental questions.
-01
-Where does stormwater originate?
+- This application was built to answer five fundamental questions.
+
+- 
+01. Where does stormwater originate?
 Analyze rainfall, impervious surfaces, land cover and development density.
 
 
-02
-How does stormwater travel?
+02. How does stormwater travel?
 Analyze stormwater pipes, drainage inlets, elevation and natural streams.
 
 
-03
-Where is stormwater stored and treated?
+03. Where is stormwater stored and treated?
 Identify detention ponds, retention ponds, wetlands and other management facilities.
 
 
-04
-Where does stormwater discharge?
+04. Where does stormwater discharge?
 Identify outfalls, receiving streams, rivers and downstream watersheds.
 
 
-05
-What is the potential environmental impact?
+05. What is the potential environmental impact?
 Analyze runoff volumes, flood exposure, water quality and infrastructure capacity.
 
 ## Technology Stack
@@ -182,6 +105,45 @@ Analyze runoff volumes, flood exposure, water quality and infrastructure capacit
 - ArcGIS Dashboards
 - SQL Reporting Views
 - Infrastructure Performance Metrics
+
+## SQL Server Performance Testing
+
+Date: December 10, 2026
+
+### Test Environment
+
+- SQL Server 2025 Standard Developer Edition
+- Native SQL Server spatial geometry
+- 5 simulated stormwater pipes
+- 2 simulated watershed polygons
+- 9 simulated infrastructure inspections
+- GEOMETRY_AUTO_GRID spatial indexing
+
+### Benchmark Results
+
+| Metric | Before Indexing | After Indexing |
+|---|---:|---:|
+| Logical Reads | 4 | 4 |
+| Execution Time | 68 ms | 2 ms |
+| Observed Time Reduction | N/A | 97.06% |
+| Observed Speedup | N/A | 34x |
+
+### Findings
+
+The initial performance test demonstrated a significant
+reduction in observed execution time, while logical
+reads remained unchanged.
+
+Due to the small sample dataset, query caching,
+compilation overhead and execution plan selection
+may influence these results.
+
+Additional benchmarking will be performed after
+importing actual Anne Arundel County GIS datasets.
+
+Spatial index utilization must be verified through
+SQL Server execution plan analysis.
+
 
 ## System Architecture
 

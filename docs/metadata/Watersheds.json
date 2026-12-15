@@ -1,0 +1,1386 @@
+﻿{
+ "currentVersion": 11.5,
+ "cimVersion": "3.5.0",
+ "id": 10,
+ "name": "Watersheds",
+ "type": "Feature Layer",
+ "parentLayer": null,
+ "defaultVisibility": false,
+ "minScale": 0,
+ "maxScale": 0,
+ "canScaleSymbols": false,
+ "geometryType": "esriGeometryPolygon",
+ "description": "",
+ "copyrightText": "",
+ "editFieldsInfo": null,
+ "ownershipBasedAccessControlForFeatures": null,
+ "syncCanReturnChanges": false,
+ "relationships": [],
+ "isDataVersioned": false,
+ "isDataArchived": false,
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataBranchVersioned": false,
+ "isDataReplicaTracked": false,
+ "isCoGoEnabled": false,
+ "modelName": "GP_8675134",
+ "supportsRollbackOnFailureParameter": true,
+ "archivingInfo": {
+  "supportsQueryWithHistoricMoment": false,
+  "startArchivingMoment": -1
+ },
+ "supportsStatistics": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsAdvancedQueries": true,
+ "supportsValidateSQL": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsQuantizationEditMode": true,
+ "supportsCalculate": true,
+ "supportsASyncCalculate": true,
+ "supportsDurableUrlForSyncModelNone": false,
+ "supportsDatumTransformation": true,
+ "advancedQueryCapabilities": {
+  "supportsPagination": true,
+  "supportsQueryWithDistance": true,
+  "supportsReturningQueryExtent": true,
+  "supportsStatistics": true,
+  "supportsPercentileStatistics": true,
+  "supportsHavingClause": true,
+  "supportsOrderBy": true,
+  "supportsDistinct": true,
+  "supportsCountDistinct": true,
+  "supportsAdvancedQueryRelated": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsCurrentUserQueries": true,
+  "supportsFullTextSearch": true,
+  "fullTextSearchCapabilities": {
+   "supportsSearchOperator": true,
+   "supportsOperator": false,
+   "supportsSqlExpressionInFullText": true
+  },
+  "fullTextSearchableFields": [],
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": true,
+  "supportsReturningGeometryEnvelope": true,
+  "supportsSqlExpression": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsLod": false,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryAnalytic": true,
+  "supportsTrueCurve": true,
+  "supportedCurveTypes": [
+   "esriGeometryCircularArc",
+   "esriGeometryEllipticArc",
+   "esriGeometryBezier3Curve"
+  ],
+  "supportsQueryWithCacheHint": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsLinearRegression": true,
+  "supportsAsync": true,
+  "supportsPercentileAnalytic": true
+ },
+ "advancedEditingCapabilities": {
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsAsyncApplyEdits": true,
+  "supportsApplyEditsbyUploadID": true,
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF"
+ },
+ "hasGeometryProperties": true,
+ "geometryProperties": {
+  "shapeAreaFieldName": "Shape__Area",
+  "shapeLengthFieldName": "Shape__Length",
+  "units": "esriFeet"
+ },
+ "hasMetadata": true,
+ "extent": {
+  "xmin": 1357656.4999259114,
+  "ymin": 381233.3752529025,
+  "xmax": 1484278.1249630004,
+  "ymax": 572278.8747228086,
+  "spatialReference": {
+   "wkid": 2893,
+   "latestWkid": 2893,
+   "xyTolerance": 0.003280833333333333,
+   "zTolerance": 0.001,
+   "mTolerance": 0.001,
+   "falseX": -120561100,
+   "falseY": -95444400,
+   "xyUnits": 3048.0060960121928,
+   "falseZ": -100000,
+   "zUnits": 10000,
+   "falseM": -100000,
+   "mUnits": 10000
+  }
+ },
+ "spatialReference": {
+  "wkid": 2893,
+  "latestWkid": 2893,
+  "xyTolerance": 0.003280833333333333,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -120561100,
+  "falseY": -95444400,
+  "xyUnits": 3048.0060960121928,
+  "falseZ": -100000,
+  "zUnits": 10000,
+  "falseM": -100000,
+  "mUnits": 10000
+ },
+ "sourceSpatialReference": {
+  "wkid": 2893,
+  "latestWkid": 2893,
+  "xyTolerance": 0.00328083333333333,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -120561100,
+  "falseY": -95444400,
+  "xyUnits": 3048.00609601219,
+  "falseZ": 0,
+  "zUnits": 1,
+  "falseM": 0,
+  "mUnits": 1
+ },
+ "drawingInfo": {
+  "renderer": {
+   "type": "uniqueValue",
+   "field1": "WATERSHED",
+   "uniqueValueGroups": [
+    {
+     "heading": "",
+     "classes": [
+      {
+       "label": "Bodkin Creek",
+       "description": "Bodkin Creek",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         237,
+         100,
+         168,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Bodkin Creek"
+        ]
+       ]
+      },
+      {
+       "label": "Herring Bay",
+       "description": "Herring Bay",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         242,
+         85,
+         85,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Herring Bay"
+        ]
+       ]
+      },
+      {
+       "label": "Little Patuxent",
+       "description": "Little Patuxent",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         144,
+         166,
+         73,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Little Patuxent"
+        ]
+       ]
+      },
+      {
+       "label": "Lower Patuxent",
+       "description": "Lower Patuxent",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         135,
+         82,
+         112,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Lower Patuxent"
+        ]
+       ]
+      },
+      {
+       "label": "Magothy River",
+       "description": "Magothy River",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         67,
+         67,
+         186,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Magothy River"
+        ]
+       ]
+      },
+      {
+       "label": "Middle Patuxent",
+       "description": "Middle Patuxent",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         58,
+         161,
+         128,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Middle Patuxent"
+        ]
+       ]
+      },
+      {
+       "label": "Patapsco Non-Tidal",
+       "description": "Patapsco Non-Tidal",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         240,
+         215,
+         158,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Patapsco Non-Tidal"
+        ]
+       ]
+      },
+      {
+       "label": "Patapsco Tidal",
+       "description": "Patapsco Tidal",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         208,
+         86,
+         219,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Patapsco Tidal"
+        ]
+       ]
+      },
+      {
+       "label": "Rhode River",
+       "description": "Rhode River",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         150,
+         250,
+         233,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Rhode River"
+        ]
+       ]
+      },
+      {
+       "label": "Severn River",
+       "description": "Severn River",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         211,
+         155,
+         235,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Severn River"
+        ]
+       ]
+      },
+      {
+       "label": "South River",
+       "description": "South River",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         127,
+         222,
+         80,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "South River"
+        ]
+       ]
+      },
+      {
+       "label": "Upper Patuxent",
+       "description": "Upper Patuxent",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         76,
+         143,
+         199,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "Upper Patuxent"
+        ]
+       ]
+      },
+      {
+       "label": "West River",
+       "description": "West River",
+       "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+         133,
+         101,
+         48,
+         255
+        ],
+        "outline": {
+         "type": "esriSLS",
+         "style": "esriSLSSolid",
+         "color": [
+          110,
+          110,
+          110,
+          255
+         ],
+         "width": 0.4
+        }
+       },
+       "values": [
+        [
+         "West River"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "uniqueValueInfos": [
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       237,
+       100,
+       168,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Bodkin Creek",
+     "label": "Bodkin Creek"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       242,
+       85,
+       85,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Herring Bay",
+     "label": "Herring Bay"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       144,
+       166,
+       73,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Little Patuxent",
+     "label": "Little Patuxent"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       135,
+       82,
+       112,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Lower Patuxent",
+     "label": "Lower Patuxent"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       67,
+       67,
+       186,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Magothy River",
+     "label": "Magothy River"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       58,
+       161,
+       128,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Middle Patuxent",
+     "label": "Middle Patuxent"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       240,
+       215,
+       158,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Patapsco Non-Tidal",
+     "label": "Patapsco Non-Tidal"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       208,
+       86,
+       219,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Patapsco Tidal",
+     "label": "Patapsco Tidal"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       150,
+       250,
+       233,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Rhode River",
+     "label": "Rhode River"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       211,
+       155,
+       235,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Severn River",
+     "label": "Severn River"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       127,
+       222,
+       80,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "South River",
+     "label": "South River"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       76,
+       143,
+       199,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "Upper Patuxent",
+     "label": "Upper Patuxent"
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       133,
+       101,
+       48,
+       255
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        110,
+        110,
+        110,
+        255
+       ],
+       "width": 0.4
+      }
+     },
+     "value": "West River",
+     "label": "West River"
+    }
+   ],
+   "fieldDelimiter": ","
+  },
+  "scaleSymbols": true,
+  "transparency": 0,
+  "labelingInfo": null
+ },
+ "hasM": false,
+ "hasZ": false,
+ "allowGeometryUpdates": false,
+ "allowTrueCurvesUpdates": false,
+ "onlyAllowTrueCurveUpdatesByTrueCurveClients": false,
+ "hasAttachments": false,
+ "supportsApplyEditsWithGlobalIds": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "objectIdField": "OBJECTID",
+ "globalIdField": "",
+ "displayField": "OBJECTID",
+ "typeIdField": "WATERSHED",
+ "subtypeField": "",
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID",
+   "alias": "OBJECTID",
+   "domain": null,
+   "editable": false,
+   "nullable": false,
+   "defaultValue": null,
+   "modelName": "OBJECTID"
+  },
+  {
+   "name": "WATERSHED",
+   "type": "esriFieldTypeString",
+   "alias": "WATERSHED",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 30,
+   "defaultValue": null,
+   "modelName": "WATERSHED"
+  },
+  {
+   "name": "MDE6NAME",
+   "type": "esriFieldTypeString",
+   "alias": "MDE6NAME",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "MDE6NAME"
+  },
+  {
+   "name": "CODE",
+   "type": "esriFieldTypeString",
+   "alias": "CODE",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "CODE"
+  },
+  {
+   "name": "ACRES",
+   "type": "esriFieldTypeDouble",
+   "alias": "ACRES",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "ACRES"
+  },
+  {
+   "name": "ACCT_NO",
+   "type": "esriFieldTypeDouble",
+   "alias": "ACCT_NO",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "ACCT_NO"
+  },
+  {
+   "name": "Acct_Let",
+   "type": "esriFieldTypeString",
+   "alias": "Acct_Let",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 10,
+   "defaultValue": null,
+   "modelName": "Acct_Let"
+  },
+  {
+   "name": "CODE_2",
+   "type": "esriFieldTypeString",
+   "alias": "CODE_2",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 8,
+   "defaultValue": null,
+   "modelName": "CODE_2"
+  },
+  {
+   "name": "WshedAcres",
+   "type": "esriFieldTypeDouble",
+   "alias": "WshedAcres",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "WshedAcres"
+  },
+  {
+   "name": "Shape__Area",
+   "type": "esriFieldTypeDouble",
+   "alias": "Shape.STArea()",
+   "domain": null,
+   "editable": false,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "Shape.STArea()",
+   "required": true
+  },
+  {
+   "name": "Shape__Length",
+   "type": "esriFieldTypeDouble",
+   "alias": "Shape.STLength()",
+   "domain": null,
+   "editable": false,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "Shape.STLength()",
+   "required": true
+  }
+ ],
+ "geometryField": {
+  "name": "Shape",
+  "type": "esriFieldTypeGeometry",
+  "alias": "Shape",
+  "domain": null,
+  "editable": false,
+  "nullable": true,
+  "defaultValue": null,
+  "modelName": "Shape"
+ },
+ "indexes": [
+  {
+   "name": "R1430_pk",
+   "isAscending": true,
+   "isUnique": true,
+   "description": "",
+   "fields": "OBJECTID"
+  },
+  {
+   "name": "S1390_idx",
+   "isAscending": true,
+   "isUnique": true,
+   "description": "",
+   "fields": "Shape"
+  }
+ ],
+ "datesInUnknownTimezone": false,
+ "dateFieldsTimeReference": {
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC",
+  "respectsDaylightSaving": false
+ },
+ "preferredTimeReference": null,
+ "types": [
+  {
+   "id": "Bodkin Creek",
+   "name": "Bodkin Creek",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Bodkin Creek",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Bodkin Creek",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Herring Bay",
+   "name": "Herring Bay",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Herring Bay",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Herring Bay",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Little Patuxent",
+   "name": "Little Patuxent",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Little Patuxent",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Little Patuxent",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Lower Patuxent",
+   "name": "Lower Patuxent",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Lower Patuxent",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Lower Patuxent",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Magothy River",
+   "name": "Magothy River",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Magothy River",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Magothy River",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Middle Patuxent",
+   "name": "Middle Patuxent",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Middle Patuxent",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Middle Patuxent",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Patapsco Non-Tidal",
+   "name": "Patapsco Non-Tidal",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Patapsco Non-Tidal",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Patapsco Non-Tidal",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Patapsco Tidal",
+   "name": "Patapsco Tidal",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Patapsco Tidal",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Patapsco Tidal",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Rhode River",
+   "name": "Rhode River",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Rhode River",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Rhode River",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Severn River",
+   "name": "Severn River",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Severn River",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Severn River",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "South River",
+   "name": "South River",
+   "domains": {},
+   "templates": [
+    {
+     "name": "South River",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "South River",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "Upper Patuxent",
+   "name": "Upper Patuxent",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Upper Patuxent",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "Upper Patuxent",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  },
+  {
+   "id": "West River",
+   "name": "West River",
+   "domains": {},
+   "templates": [
+    {
+     "name": "West River",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "WshedAcres": null,
+       "CODE_2": null,
+       "WATERSHED": "West River",
+       "MDE6NAME": null,
+       "CODE": null,
+       "ACRES": null,
+       "ACCT_NO": null,
+       "Acct_Let": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolPolygon"
+    }
+   ]
+  }
+ ],
+ "templates": [],
+ "maxRecordCount": 4000,
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedExportFormats": "sqlite,filegdb,shapefile,csv,geojson",
+ "capabilities": "Query,Extract",
+ "useStandardizedQueries": true,
+ "bigIntegerRestrictedTo53Bits": true,
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAppend": true,
+ "supportedAppendFormats": "FILEGDB,PBF",
+ "standardMaxRecordCount": 4000,
+ "tileMaxRecordCount": 4000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "maxRecordCountFactor": 1,
+ "serviceItemId": "61cecdae74f7403794163a08be12c63d"
+}

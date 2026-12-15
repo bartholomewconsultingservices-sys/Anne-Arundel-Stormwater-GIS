@@ -1,0 +1,1121 @@
+﻿{
+ "currentVersion": 11.5,
+ "cimVersion": "3.5.0",
+ "id": 5,
+ "name": "Storm Pipes",
+ "type": "Feature Layer",
+ "description": "Layer published nightly. The Stormwater Pipes layer was generated using a combination of Construction drawings (as-builts), survey captured locations, orthophotos, and field inspection descriptions. The data is updated and maintained on a daily basis by DPW, BOE, Technical Engineering Staff.",
+ "geometryType": "esriGeometryPolyline",
+ "sourceSpatialReference": {
+  "wkid": 2893,
+  "latestWkid": 2893,
+  "xyTolerance": 0.003280833333333333,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -120561100,
+  "falseY": -95444400,
+  "xyUnits": 3048.0060960121928,
+  "falseZ": 0,
+  "zUnits": 1,
+  "falseM": 0,
+  "mUnits": 1
+ },
+ "spatialReference": {
+  "wkid": 2893,
+  "latestWkid": 2893,
+  "xyTolerance": 0.003280833333333333,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -120561100,
+  "falseY": -95444400,
+  "xyUnits": 3048.0060960121928,
+  "falseZ": -100000,
+  "zUnits": 10000,
+  "falseM": -100000,
+  "mUnits": 10000
+ },
+ "copyrightText": "Anne Arundel County, Department of Public Works, Bureau of Engineering, Technical Engineering",
+ "parentLayer": null,
+ "subLayers": [],
+ "minScale": 19000,
+ "maxScale": 0,
+ "referenceScale": 0.0,
+ "drawingInfo": {
+  "renderer": {
+   "type": "simple",
+   "symbol": {
+    "type": "esriSLS",
+    "style": "esriSLSSolid",
+    "color": [
+     76,
+     0,
+     115,
+     255
+    ],
+    "width": 2.5
+   }
+  },
+  "scaleSymbols": true,
+  "transparency": 0,
+  "labelingInfo": [
+   {
+    "labelExpressionInfo": {
+     "expression": "$feature.VERT_DIAMETER + '\"' + 'SD'",
+     "title": "Pipes"
+    },
+    "labelPlacement": "esriServerLinePlacementAboveAlong",
+    "textLayout": "straight",
+    "deconflictionStrategy": "dynamic",
+    "allowOverrun": true,
+    "repeatLabel": false,
+    "lineConnection": "none",
+    "multiPart": "labelPerFeature",
+    "useClippedGeometry": false,
+    "stackLabel": true,
+    "stackAlignment": "dynamic",
+    "removeDuplicates": "none",
+    "stackRowLength": 24,
+    "where": "BARREL_SHAPE = 'C'",
+    "useCodedValues": true,
+    "maxScale": 0,
+    "minScale": 5000,
+    "name": "Circular",
+    "priority": -1,
+    "symbol": {
+     "type": "esriTS",
+     "color": [
+      76,
+      0,
+      115,
+      255
+     ],
+     "backgroundColor": null,
+     "borderLineColor": null,
+     "borderLineSize": null,
+     "verticalAlignment": "bottom",
+     "horizontalAlignment": "left",
+     "rightToLeft": false,
+     "angle": 0,
+     "xoffset": 0,
+     "yoffset": 0,
+     "kerning": true,
+     "haloColor": [
+      232,
+      190,
+      255,
+      255
+     ],
+     "haloSize": 1,
+     "font": {
+      "family": "Arial",
+      "size": 10,
+      "style": "normal",
+      "weight": "bold",
+      "decoration": "none"
+     }
+    }
+   },
+   {
+    "labelExpressionInfo": {
+     "expression": "$feature.VERT_DIAMETER + '\" x ' + $feature.HORIZ_DIAMETER + '\"' + ' SD'",
+     "title": "Custom"
+    },
+    "labelPlacement": "esriServerLinePlacementAboveAlong",
+    "textLayout": "straight",
+    "deconflictionStrategy": "dynamic",
+    "allowOverrun": true,
+    "repeatLabel": false,
+    "lineConnection": "none",
+    "multiPart": "labelPerFeature",
+    "useClippedGeometry": false,
+    "stackLabel": false,
+    "removeDuplicates": "none",
+    "where": "BARREL_SHAPE <> 'C'",
+    "useCodedValues": true,
+    "maxScale": 0,
+    "minScale": 5000,
+    "name": "Non-Circular",
+    "priority": -1,
+    "symbol": {
+     "type": "esriTS",
+     "color": [
+      76,
+      0,
+      115,
+      255
+     ],
+     "backgroundColor": null,
+     "borderLineColor": null,
+     "borderLineSize": null,
+     "verticalAlignment": "bottom",
+     "horizontalAlignment": "left",
+     "rightToLeft": false,
+     "angle": 0,
+     "xoffset": 0,
+     "yoffset": 0,
+     "kerning": true,
+     "haloColor": [
+      232,
+      190,
+      255,
+      255
+     ],
+     "haloSize": 1,
+     "font": {
+      "family": "Arial",
+      "size": 10,
+      "style": "normal",
+      "weight": "bold",
+      "decoration": "none"
+     }
+    }
+   }
+  ]
+ },
+ "defaultVisibility": false,
+ "extent": {
+  "xmin": 1357780.688325718,
+  "ymin": 382338.94751672447,
+  "xmax": 1481595.242205307,
+  "ymax": 571996.8024522215,
+  "spatialReference": {
+   "wkid": 2893,
+   "latestWkid": 2893,
+   "xyTolerance": 0.003280833333333333,
+   "zTolerance": 0.001,
+   "mTolerance": 0.001,
+   "falseX": -120561100,
+   "falseY": -95444400,
+   "xyUnits": 3048.0060960121928,
+   "falseZ": -100000,
+   "zUnits": 10000,
+   "falseM": -100000,
+   "mUnits": 10000
+  }
+ },
+ "hasAttachments": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "displayField": "NAME_NUMBER",
+ "typeIdField": null,
+ "subtypeFieldName": null,
+ "subtypeField": null,
+ "defaultSubtypeCode": null,
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID",
+   "alias": "OBJECTID",
+   "domain": null
+  },
+  {
+   "name": "TYPE",
+   "type": "esriFieldTypeString",
+   "alias": "TYPE",
+   "length": 1,
+   "domain": null
+  },
+  {
+   "name": "SOURCE",
+   "type": "esriFieldTypeString",
+   "alias": "SOURCE",
+   "length": 15,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STSOURCE",
+    "description": "Source attribute values for all layers",
+    "codedValues": [
+     {
+      "name": "200MAP",
+      "code": "200MAP"
+     },
+     {
+      "name": "200_ADJ40",
+      "code": "200_ADJ40"
+     },
+     {
+      "name": "40MAP",
+      "code": "40MAP"
+     },
+     {
+      "name": "CADD",
+      "code": "CADD"
+     },
+     {
+      "name": "DGPS",
+      "code": "DGPS"
+     },
+     {
+      "name": "ORTHO",
+      "code": "ORTHO"
+     },
+     {
+      "name": "SCALE",
+      "code": "SCALE"
+     },
+     {
+      "name": "GRADING PLAN",
+      "code": "GPLAN"
+     },
+     {
+      "name": "FROM INSPECTION",
+      "code": "INSPECTION"
+     },
+     {
+      "name": "AS BUILT",
+      "code": "AS BUILT"
+     },
+     {
+      "name": "CCTV SURVEY",
+      "code": "CCTV"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "PRIVATE",
+   "type": "esriFieldTypeString",
+   "alias": "PRIVATE",
+   "length": 3,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STPRIVATE",
+    "description": "Boolean attribute for all layers",
+    "codedValues": [
+     {
+      "name": "Yes",
+      "code": "Y"
+     },
+     {
+      "name": "No",
+      "code": "N"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "IMD_ID",
+   "type": "esriFieldTypeString",
+   "alias": "IMD_ID",
+   "length": 16,
+   "domain": null
+  },
+  {
+   "name": "TRACING",
+   "type": "esriFieldTypeString",
+   "alias": "TRACING",
+   "length": 16,
+   "domain": null
+  },
+  {
+   "name": "LENGTH",
+   "type": "esriFieldTypeDouble",
+   "alias": "LENGTH",
+   "domain": null
+  },
+  {
+   "name": "FEATURE_ID",
+   "type": "esriFieldTypeString",
+   "alias": "FEATURE_ID",
+   "length": 14,
+   "domain": null
+  },
+  {
+   "name": "FROM_NODE",
+   "type": "esriFieldTypeString",
+   "alias": "FROM NODE",
+   "length": 12,
+   "domain": null
+  },
+  {
+   "name": "TO_NODE",
+   "type": "esriFieldTypeString",
+   "alias": "TO NODE",
+   "length": 12,
+   "domain": null
+  },
+  {
+   "name": "Shape",
+   "type": "esriFieldTypeGeometry",
+   "alias": "Shape",
+   "domain": null
+  },
+  {
+   "name": "Shape.STLength()",
+   "type": "esriFieldTypeDouble",
+   "alias": "Shape.STLength()",
+   "domain": null
+  },
+  {
+   "name": "NAME_NUMBER",
+   "type": "esriFieldTypeString",
+   "alias": "ASSET NAME",
+   "length": 255,
+   "domain": null
+  },
+  {
+   "name": "MAINTAINED",
+   "type": "esriFieldTypeString",
+   "alias": "MAINTAINED",
+   "length": 255,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STMAINTAINED",
+    "description": "Maintained by attribute values for all layers",
+    "codedValues": [
+     {
+      "name": "Board of Education",
+      "code": "BOE"
+     },
+     {
+      "name": "State Highway Administration",
+      "code": "SHA"
+     },
+     {
+      "name": "Parks",
+      "code": "PKS"
+     },
+     {
+      "name": "Private",
+      "code": "PRIV"
+     },
+     {
+      "name": "Unknown",
+      "code": "UNK"
+     },
+     {
+      "name": "County",
+      "code": "COUNTY"
+     },
+     {
+      "name": "Maryland Transit Administration",
+      "code": "MTA"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "D_INSPECTION_RESP",
+   "type": "esriFieldTypeString",
+   "alias": "INSPECTION RESP",
+   "length": 15,
+   "domain": null
+  },
+  {
+   "name": "DISPOSITION",
+   "type": "esriFieldTypeString",
+   "alias": "DISPOSITION",
+   "length": 255,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STDISPOSITION",
+    "description": "Storm drain structure disposition state for all layers",
+    "codedValues": [
+     {
+      "name": "Abandoned in place (not in use)",
+      "code": "AIP"
+     },
+     {
+      "name": "Temporary",
+      "code": "TEMP"
+     },
+     {
+      "name": "In service and being used (As Built)",
+      "code": "ISBU"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "MATERIAL",
+   "type": "esriFieldTypeString",
+   "alias": "MATERIAL",
+   "length": 255,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STPIPEMATERIAL",
+    "description": "Material attributes for storm drain pipes. NASSCO values",
+    "codedValues": [
+     {
+      "name": "Corrugated Metal Pipe",
+      "code": "CMP"
+     },
+     {
+      "name": "Polyethylene",
+      "code": "PE"
+     },
+     {
+      "name": "Reinforced Concrete Pipe",
+      "code": "RCP"
+     },
+     {
+      "name": "Fiberglass Reinforced Pipe",
+      "code": "FRP"
+     },
+     {
+      "name": "Other",
+      "code": "ZZZ"
+     },
+     {
+      "name": "Not Known",
+      "code": "XXX"
+     },
+     {
+      "name": "Steel Pipe",
+      "code": "SP"
+     },
+     {
+      "name": "Vitrified Clay Pipe",
+      "code": "VCP"
+     },
+     {
+      "name": "Cast Iron",
+      "code": "CAS"
+     },
+     {
+      "name": "Polypropylene",
+      "code": "PP"
+     },
+     {
+      "name": "Polyvinyl Chloride",
+      "code": "PVC"
+     },
+     {
+      "name": "Ductile Iron Pipe",
+      "code": "DIP"
+     },
+     {
+      "name": "Acrylonitrile Butediene Styrene",
+      "code": "ABS"
+     },
+     {
+      "name": "Asbestos Cement",
+      "code": "AC"
+     },
+     {
+      "name": "Brick",
+      "code": "BR"
+     },
+     {
+      "name": "Clay-lined Concrete Pipe",
+      "code": "CLC"
+     },
+     {
+      "name": "Concrete Pipe (non-reinforced)",
+      "code": "CP"
+     },
+     {
+      "name": "Concrete Segments (bolted)",
+      "code": "CSB"
+     },
+     {
+      "name": "Concrete Segments (unbolted)",
+      "code": "CSU"
+     },
+     {
+      "name": "Clay Tile",
+      "code": "CT"
+     },
+     {
+      "name": "Pitch Fiber (Orangeburg)",
+      "code": "OB"
+     },
+     {
+      "name": "Pre-stressed Concrete Cylinder Pipe",
+      "code": "PCCP"
+     },
+     {
+      "name": "Polymer Concrete Pipe",
+      "code": "PCP"
+     },
+     {
+      "name": "Plastic/Steel Composite",
+      "code": "PSC"
+     },
+     {
+      "name": "Reinforced Plastic Pipe (Truss Pipe)",
+      "code": "RPM"
+     },
+     {
+      "name": "Segmented Block",
+      "code": "SB"
+     },
+     {
+      "name": "Wood",
+      "code": "WD"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "VERT_DIAMETER",
+   "type": "esriFieldTypeDouble",
+   "alias": "VERT DIAMETER",
+   "domain": null
+  },
+  {
+   "name": "HORIZ_DIAMETER",
+   "type": "esriFieldTypeDouble",
+   "alias": "HORIZ DIAMETER",
+   "domain": null
+  },
+  {
+   "name": "BARREL_SHAPE",
+   "type": "esriFieldTypeString",
+   "alias": "BARREL SHAPE",
+   "length": 20,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STSHAPE",
+    "description": "CSDS values for culverts, pipes & manholes. NASSCO values",
+    "codedValues": [
+     {
+      "name": "Square",
+      "code": "S"
+     },
+     {
+      "name": "Circular",
+      "code": "C"
+     },
+     {
+      "name": "Oval",
+      "code": "O"
+     },
+     {
+      "name": "Arched",
+      "code": "A"
+     },
+     {
+      "name": "Other",
+      "code": "Z"
+     },
+     {
+      "name": "Rectangular",
+      "code": "R"
+     },
+     {
+      "name": "Trapezoidal",
+      "code": "T"
+     },
+     {
+      "name": "Unknown",
+      "code": "U"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "INVERT_IN",
+   "type": "esriFieldTypeDouble",
+   "alias": "INVERT IN",
+   "domain": null
+  },
+  {
+   "name": "INVERT_OUT",
+   "type": "esriFieldTypeDouble",
+   "alias": "INVERT OUT",
+   "domain": null
+  },
+  {
+   "name": "COMMENTS",
+   "type": "esriFieldTypeString",
+   "alias": "COMMENTS",
+   "length": 512,
+   "domain": null
+  },
+  {
+   "name": "LAST_CHANGE_DATE",
+   "type": "esriFieldTypeDate",
+   "alias": "LAST CHANGE DATE",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "ROW_CREATE_DT",
+   "type": "esriFieldTypeDate",
+   "alias": "ROW CREATE DT",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "GlobalID",
+   "type": "esriFieldTypeGlobalID",
+   "alias": "GlobalID",
+   "length": 38,
+   "domain": null
+  },
+  {
+   "name": "created_user",
+   "type": "esriFieldTypeString",
+   "alias": "created_user",
+   "length": 255,
+   "domain": null
+  },
+  {
+   "name": "created_date",
+   "type": "esriFieldTypeDate",
+   "alias": "created_date",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "last_edited_user",
+   "type": "esriFieldTypeString",
+   "alias": "last_edited_user",
+   "length": 255,
+   "domain": null
+  },
+  {
+   "name": "last_edited_date",
+   "type": "esriFieldTypeDate",
+   "alias": "last_edited_date",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "SHEET_LINK",
+   "type": "esriFieldTypeString",
+   "alias": "Sheet Link",
+   "length": 255,
+   "domain": null
+  },
+  {
+   "name": "TE_NUM",
+   "type": "esriFieldTypeString",
+   "alias": "TE Number",
+   "length": 30,
+   "domain": null
+  },
+  {
+   "name": "DRAW_SET_LINK",
+   "type": "esriFieldTypeString",
+   "alias": "Drawing Set Link",
+   "length": 255,
+   "domain": null
+  },
+  {
+   "name": "LINING_METHOD",
+   "type": "esriFieldTypeString",
+   "alias": "Lining Method",
+   "length": 30,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STLININGMETHOD",
+    "description": "Pipe and Culvert linings from inspection. NASSCO values",
+    "codedValues": [
+     {
+      "name": "Cured-In-Place Pipe",
+      "code": "CIP"
+     },
+     {
+      "name": "Fold and Form or Deform/Reform",
+      "code": "FF"
+     },
+     {
+      "name": "Formed-In-Place Liner",
+      "code": "FP"
+     },
+     {
+      "name": "Grout-In-Place Liner",
+      "code": "GP"
+     },
+     {
+      "name": "Glass Reinforced Cement",
+      "code": "GRC"
+     },
+     {
+      "name": "None",
+      "code": "N"
+     },
+     {
+      "name": "Continuous Slip Liner",
+      "code": "SC"
+     },
+     {
+      "name": "Sectional Slip Liner",
+      "code": "SE"
+     },
+     {
+      "name": "Spray Liner",
+      "code": "SL"
+     },
+     {
+      "name": "Segmented Panel",
+      "code": "SN"
+     },
+     {
+      "name": "Segmented Pipe",
+      "code": "SP"
+     },
+     {
+      "name": "Spiral Wound",
+      "code": "SW"
+     },
+     {
+      "name": "Not Known",
+      "code": "XX"
+     },
+     {
+      "name": "Other",
+      "code": "ZZ"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "USRimtoInvert",
+   "type": "esriFieldTypeDouble",
+   "alias": "US Rim to Invert",
+   "domain": null
+  },
+  {
+   "name": "DSRimtoInvert",
+   "type": "esriFieldTypeDouble",
+   "alias": "DS Rim to Invert",
+   "domain": null
+  },
+  {
+   "name": "INSTALLATION_DATE",
+   "type": "esriFieldTypeDate",
+   "alias": "Installation Date",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "INSTALLATION_DATE_SOURCE",
+   "type": "esriFieldTypeString",
+   "alias": "Installation Date Source",
+   "length": 30,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STINSTALLDATESOURCEPIPES",
+    "description": "Install date source values from KCI for pipes and culverts",
+    "codedValues": [
+     {
+      "name": "AB",
+      "code": "AB"
+     },
+     {
+      "name": "PROX FEAT YR",
+      "code": "PFY"
+     },
+     {
+      "name": "ATT SW PIPE",
+      "code": "ASP"
+     },
+     {
+      "name": "ADJ FEAT AB",
+      "code": "AFA"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "INSTALLATION_YEAR",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Installation Year",
+   "domain": null
+  },
+  {
+   "name": "COATING_METHOD",
+   "type": "esriFieldTypeString",
+   "alias": "Coating Method",
+   "length": 255,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STCOATINGMETHOD",
+    "description": "Pipe and Culvert linings from inspection.  NASSCO values",
+    "codedValues": [
+     {
+      "name": "Cement Mortar",
+      "code": "CM"
+     },
+     {
+      "name": "Coal Tar or Bituminous",
+      "code": "CT"
+     },
+     {
+      "name": "Epoxy",
+      "code": "EP"
+     },
+     {
+      "name": "Polyethylene",
+      "code": "PE"
+     },
+     {
+      "name": "Polyvinyl Chloride",
+      "code": "PVC"
+     },
+     {
+      "name": "Polyurea",
+      "code": "PU"
+     },
+     {
+      "name": "Not Known",
+      "code": "XX"
+     },
+     {
+      "name": "Other",
+      "code": "ZZ"
+     },
+     {
+      "name": "Polyurethane",
+      "code": "PO"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "CURE_TYPE",
+   "type": "esriFieldTypeString",
+   "alias": "Cure Type",
+   "length": 30,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STCURETYPE",
+    "description": "Pipe and Culvert cure type from inspection.  NASSCO values",
+    "codedValues": [
+     {
+      "name": "Ambient",
+      "code": "A"
+     },
+     {
+      "name": "Hot Water",
+      "code": "HW"
+     },
+     {
+      "name": "UV Light",
+      "code": "UVL"
+     },
+     {
+      "name": "Hot Air/Steam",
+      "code": "HA"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "DATE_LINED",
+   "type": "esriFieldTypeDate",
+   "alias": "Date Lined",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "CONTRACTOR",
+   "type": "esriFieldTypeString",
+   "alias": "Contractor",
+   "length": 12,
+   "domain": {
+    "type": "codedValue",
+    "name": "WS1_STCONTRACTOR",
+    "description": "Pipe and Culvert contractor from inpsection.  NASSCO values",
+    "codedValues": [
+     {
+      "name": "Mr. Rehab",
+      "code": "MR"
+     },
+     {
+      "name": "ProShot",
+      "code": "PS"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "WARRANTY_LENGTH_YEARS",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Warranty Length Years",
+   "domain": null
+  },
+  {
+   "name": "STREET",
+   "type": "esriFieldTypeString",
+   "alias": "Street",
+   "length": 255,
+   "domain": null
+  },
+  {
+   "name": "CITY",
+   "type": "esriFieldTypeString",
+   "alias": "City",
+   "length": 255,
+   "domain": null
+  },
+  {
+   "name": "YEAR_LINED",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Year Lined",
+   "domain": null
+  },
+  {
+   "name": "CONDITION_INDEX",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Condition Index",
+   "domain": {
+    "type": "range",
+    "name": "WS1_STINDEX",
+    "description": "Pipe condition rating",
+    "range": [
+     1,
+     5
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "INSPECTION_DATE",
+   "type": "esriFieldTypeDate",
+   "alias": "Inspection Date",
+   "length": 8,
+   "domain": null
+  },
+  {
+   "name": "CCTV_Calc_Pipe_Length",
+   "type": "esriFieldTypeDouble",
+   "alias": "CCTV Calc Pipe Length",
+   "domain": null
+  }
+ ],
+ "geometryField": {
+  "name": "Shape",
+  "type": "esriFieldTypeGeometry",
+  "alias": "Shape"
+ },
+ "indexes": [
+  {
+   "name": "R126_pk",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "description": ""
+  },
+  {
+   "name": "UUID_126",
+   "fields": "GlobalID",
+   "isAscending": true,
+   "isUnique": true,
+   "description": ""
+  },
+  {
+   "name": "UUID_OID_126",
+   "fields": "GlobalID,OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "description": ""
+  },
+  {
+   "name": "NAME_NUMBER",
+   "fields": "NAME_NUMBER",
+   "isAscending": true,
+   "isUnique": false,
+   "description": ""
+  },
+  {
+   "name": "S115_idx",
+   "fields": "Shape",
+   "isAscending": true,
+   "isUnique": true,
+   "description": ""
+  }
+ ],
+ "subtypes": [],
+ "relationships": [],
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "hasLabels": true,
+ "capabilities": "Map,Query,Data",
+ "maxRecordCount": 2000,
+ "maxSelectionCount": 2000,
+ "supportsStatistics": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsAdvancedQueries": true,
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "isDataVersioned": true,
+ "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+ "useStandardizedQueries": true,
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "advancedQueryCapabilities": {
+  "useStandardizedQueries": true,
+  "supportsStatistics": true,
+  "supportsPercentileStatistics": true,
+  "supportsHavingClause": true,
+  "supportsOrderBy": true,
+  "supportsDistinct": true,
+  "supportsCountDistinct": true,
+  "supportsAdvancedQueryRelated": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsPagination": true,
+  "supportsLod": false,
+  "supportsQueryWithLodSR": false,
+  "supportsTrueCurve": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsReturningQueryExtent": true,
+  "supportsQueryWithDistance": true,
+  "supportsSqlExpression": true,
+  "supportsTimeRelation": true,
+  "supportsSqlFormat": false,
+  "supportsQueryAnalytic": true,
+  "supportsCurrentUserQueries": true
+ },
+ "supportsDatumTransformation": true,
+ "advancedQueryAnalyticCapabilities": {
+  "supportsLinearRegression": true,
+  "supportsAsync": false,
+  "supportsPercentileAnalytic": true
+ },
+ "dateFieldsTimeReference": {
+  "timeZone": "Eastern Standard Time",
+  "timeZoneIANA": "Etc/GMT+5",
+  "respectsDaylightSaving": false
+ },
+ "preferredTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "hasGeometryProperties": true,
+ "geometryProperties": {
+  "shapeLengthFieldName": "Shape.STLength()",
+  "units": "esriFeet",
+  "mapUnits": {"uwkid": 9003}
+ },
+ "hasMetadata": true,
+ "isDataArchived": false,
+ "archivingInfo": {
+  "supportsQueryWithHistoricMoment": false,
+  "startArchivingMoment": -1
+ },
+ "supportsCoordinatesQuantization": true,
+ "supportsDynamicLegends": true,
+ "serviceItemId": "ab1f6658ec504ce293da12d4af0e5faf"
+}

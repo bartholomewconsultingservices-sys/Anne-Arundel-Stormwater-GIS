@@ -1,0 +1,3322 @@
+﻿{
+ "currentVersion": 11.5,
+ "cimVersion": "3.5.0",
+ "id": 9,
+ "name": "Streams",
+ "type": "Feature Layer",
+ "parentLayer": null,
+ "defaultVisibility": false,
+ "minScale": 0,
+ "maxScale": 0,
+ "canScaleSymbols": false,
+ "geometryType": "esriGeometryPolyline",
+ "description": "",
+ "copyrightText": "",
+ "editFieldsInfo": null,
+ "ownershipBasedAccessControlForFeatures": null,
+ "syncCanReturnChanges": false,
+ "relationships": [],
+ "isDataVersioned": false,
+ "isDataArchived": false,
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataBranchVersioned": false,
+ "isDataReplicaTracked": false,
+ "isCoGoEnabled": false,
+ "supportsRollbackOnFailureParameter": true,
+ "archivingInfo": {
+  "supportsQueryWithHistoricMoment": false,
+  "startArchivingMoment": -1
+ },
+ "supportsStatistics": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsAdvancedQueries": true,
+ "supportsValidateSQL": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsQuantizationEditMode": true,
+ "supportsCalculate": true,
+ "supportsASyncCalculate": true,
+ "supportsDurableUrlForSyncModelNone": false,
+ "supportsDatumTransformation": true,
+ "advancedQueryCapabilities": {
+  "supportsPagination": true,
+  "supportsQueryWithDistance": true,
+  "supportsReturningQueryExtent": true,
+  "supportsStatistics": true,
+  "supportsPercentileStatistics": true,
+  "supportsHavingClause": true,
+  "supportsOrderBy": true,
+  "supportsDistinct": true,
+  "supportsCountDistinct": true,
+  "supportsAdvancedQueryRelated": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsCurrentUserQueries": true,
+  "supportsFullTextSearch": true,
+  "fullTextSearchCapabilities": {
+   "supportsSearchOperator": true,
+   "supportsOperator": false,
+   "supportsSqlExpressionInFullText": true
+  },
+  "fullTextSearchableFields": [],
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": false,
+  "supportsReturningGeometryEnvelope": true,
+  "supportsSqlExpression": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsLod": false,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryAnalytic": true,
+  "supportsTrueCurve": true,
+  "supportedCurveTypes": [
+   "esriGeometryCircularArc",
+   "esriGeometryEllipticArc",
+   "esriGeometryBezier3Curve"
+  ],
+  "supportsQueryWithCacheHint": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsLinearRegression": true,
+  "supportsAsync": true,
+  "supportsPercentileAnalytic": true
+ },
+ "advancedEditingCapabilities": {
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsAsyncApplyEdits": true,
+  "supportsApplyEditsbyUploadID": true,
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF"
+ },
+ "hasGeometryProperties": true,
+ "geometryProperties": {
+  "shapeLengthFieldName": "Shape__Length",
+  "units": "esriFeet"
+ },
+ "hasMetadata": true,
+ "extent": {
+  "xmin": 1357483.6702190787,
+  "ymin": 381233.3752529025,
+  "xmax": 1484278.1249630004,
+  "ymax": 572249.966644153,
+  "spatialReference": {
+   "wkid": 2893,
+   "latestWkid": 2893,
+   "xyTolerance": 0.003280833333333333,
+   "zTolerance": 0.001,
+   "mTolerance": 0.001,
+   "falseX": -120561100,
+   "falseY": -95444400,
+   "xyUnits": 3048.0060960121928,
+   "falseZ": -100000,
+   "zUnits": 10000,
+   "falseM": -100000,
+   "mUnits": 10000
+  }
+ },
+ "spatialReference": {
+  "wkid": 2893,
+  "latestWkid": 2893,
+  "xyTolerance": 0.003280833333333333,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -120561100,
+  "falseY": -95444400,
+  "xyUnits": 3048.0060960121928,
+  "falseZ": -100000,
+  "zUnits": 10000,
+  "falseM": -100000,
+  "mUnits": 10000
+ },
+ "sourceSpatialReference": {
+  "wkid": 2893,
+  "latestWkid": 2893,
+  "xyTolerance": 0.00328083333333333,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -120561100,
+  "falseY": -95444400,
+  "xyUnits": 3048.00609601219,
+  "falseZ": 0,
+  "zUnits": 1,
+  "falseM": 0,
+  "mUnits": 1
+ },
+ "drawingInfo": {
+  "renderer": {
+   "type": "uniqueValue",
+   "field1": "TYPE",
+   "uniqueValueGroups": [
+    {
+     "heading": "",
+     "classes": [
+      {
+       "label": "Perennial Streams",
+       "description": "Perennial Streams",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+         0,
+         255,
+         255,
+         255
+        ],
+        "width": 1
+       },
+       "values": [
+        [
+         " "
+        ],
+        [
+         "Ditch"
+        ],
+        [
+         "Culvert"
+        ],
+        [
+         "Connector"
+        ],
+        [
+         "Concrete"
+        ],
+        [
+         "Floodway"
+        ],
+        [
+         "Lake/Pond"
+        ],
+        [
+         "Main Stem"
+        ],
+        [
+         "Mainstem"
+        ],
+        [
+         "Not Assessed"
+        ],
+        [
+         "Other"
+        ],
+        [
+         "Perennial"
+        ],
+        [
+         "Perennial Mainstem"
+        ],
+        [
+         "Pipe"
+        ],
+        [
+         "Pond/Lake"
+        ],
+        [
+         "SWM"
+        ],
+        [
+         "Single Stream (centerline)"
+        ],
+        [
+         "Stormdrain"
+        ],
+        [
+         "Tidal"
+        ],
+        [
+         "Underground"
+        ],
+        [
+         "Unknown"
+        ],
+        [
+         "Wetland"
+        ],
+        [
+         "Wetland/Marsh"
+        ]
+       ]
+      },
+      {
+       "label": "Intermittent and Ephemeral Streams",
+       "description": "Intermittent and Ephemeral Streams",
+       "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+         0,
+         255,
+         255,
+         255
+        ],
+        "width": 1
+       },
+       "values": [
+        [
+         "Ephemeral"
+        ],
+        [
+         "Intermittent"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "uniqueValueInfos": [
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": " ",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Ditch",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Culvert",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Connector",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Concrete",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Floodway",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Lake/Pond",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Main Stem",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Mainstem",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Not Assessed",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Other",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Perennial",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Perennial Mainstem",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Pipe",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Pond/Lake",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "SWM",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Single Stream (centerline)",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Stormdrain",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Tidal",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Underground",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Unknown",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Wetland",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSSolid",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Wetland/Marsh",
+     "label": "Perennial Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSDash",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Ephemeral",
+     "label": "Intermittent and Ephemeral Streams"
+    },
+    {
+     "symbol": {
+      "type": "esriSLS",
+      "style": "esriSLSDash",
+      "color": [
+       0,
+       255,
+       255,
+       255
+      ],
+      "width": 1
+     },
+     "value": "Intermittent",
+     "label": "Intermittent and Ephemeral Streams"
+    }
+   ],
+   "fieldDelimiter": ",",
+   "authoringInfo": {
+    "colorRamp": {
+     "type": "multipart",
+     "colorRamps": [
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        185,
+        182,
+        255
+       ],
+       "toColor": [
+        252,
+        185,
+        182,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        179,
+        252,
+        184,
+        255
+       ],
+       "toColor": [
+        179,
+        252,
+        184,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        189,
+        179,
+        252,
+        255
+       ],
+       "toColor": [
+        189,
+        179,
+        252,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        204,
+        244,
+        252,
+        255
+       ],
+       "toColor": [
+        204,
+        244,
+        252,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        244,
+        197,
+        255
+       ],
+       "toColor": [
+        252,
+        244,
+        197,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        179,
+        233,
+        255
+       ],
+       "toColor": [
+        252,
+        179,
+        233,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        212,
+        236,
+        255
+       ],
+       "toColor": [
+        252,
+        212,
+        236,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        182,
+        210,
+        252,
+        255
+       ],
+       "toColor": [
+        182,
+        210,
+        252,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        179,
+        252,
+        222,
+        255
+       ],
+       "toColor": [
+        179,
+        252,
+        222,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        231,
+        202,
+        252,
+        255
+       ],
+       "toColor": [
+        231,
+        202,
+        252,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        225,
+        210,
+        255
+       ],
+       "toColor": [
+        252,
+        225,
+        210,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        228,
+        252,
+        182,
+        255
+       ],
+       "toColor": [
+        228,
+        252,
+        182,
+        255
+       ]
+      },
+      {
+       "type": "algorithmic",
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        226,
+        252,
+        215,
+        255
+       ],
+       "toColor": [
+        226,
+        252,
+        215,
+        255
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "scaleSymbols": true,
+  "transparency": 0,
+  "labelingInfo": null
+ },
+ "hasM": false,
+ "hasZ": false,
+ "allowGeometryUpdates": false,
+ "allowTrueCurvesUpdates": false,
+ "onlyAllowTrueCurveUpdatesByTrueCurveClients": false,
+ "hasAttachments": false,
+ "supportsApplyEditsWithGlobalIds": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "objectIdField": "OBJECTID",
+ "globalIdField": "",
+ "displayField": "Name",
+ "typeIdField": "TYPE",
+ "subtypeField": "",
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID",
+   "alias": "OBJECTID",
+   "domain": null,
+   "editable": false,
+   "nullable": false,
+   "defaultValue": null,
+   "modelName": "OBJECTID"
+  },
+  {
+   "name": "ReachID",
+   "type": "esriFieldTypeString",
+   "alias": "ReachID",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "ReachID"
+  },
+  {
+   "name": "TYPE",
+   "type": "esriFieldTypeString",
+   "alias": "TYPE",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 35,
+   "defaultValue": null,
+   "modelName": "TYPE"
+  },
+  {
+   "name": "WatershedI",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "WatershedI",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "WatershedI"
+  },
+  {
+   "name": "Thred",
+   "type": "esriFieldTypeString",
+   "alias": "Thred",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 25,
+   "defaultValue": null,
+   "modelName": "Thred"
+  },
+  {
+   "name": "Strahler",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Strahler",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "Strahler"
+  },
+  {
+   "name": "Name",
+   "type": "esriFieldTypeString",
+   "alias": "Name",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "Name"
+  },
+  {
+   "name": "ShedCode",
+   "type": "esriFieldTypeString",
+   "alias": "ShedCode",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "ShedCode"
+  },
+  {
+   "name": "FieldDate",
+   "type": "esriFieldTypeDate",
+   "alias": "FieldDate",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 8,
+   "defaultValue": null,
+   "modelName": "FieldDate"
+  },
+  {
+   "name": "Investigators",
+   "type": "esriFieldTypeString",
+   "alias": "Investigators",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 25,
+   "defaultValue": null,
+   "modelName": "Investigators"
+  },
+  {
+   "name": "InvMethod",
+   "type": "esriFieldTypeString",
+   "alias": "InvMethod",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 10,
+   "defaultValue": null,
+   "modelName": "InvMethod"
+  },
+  {
+   "name": "RecentWeather",
+   "type": "esriFieldTypeString",
+   "alias": "RecentWeather",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "RecentWeather"
+  },
+  {
+   "name": "CurrentWeather",
+   "type": "esriFieldTypeString",
+   "alias": "CurrentWeather",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "CurrentWeather"
+  },
+  {
+   "name": "FlowPresent",
+   "type": "esriFieldTypeString",
+   "alias": "FlowPresent",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 3,
+   "defaultValue": null,
+   "modelName": "FlowPresent"
+  },
+  {
+   "name": "HasHabitatAssessment",
+   "type": "esriFieldTypeString",
+   "alias": "HasHabitatAssessment",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 3,
+   "defaultValue": null,
+   "modelName": "HasHabitatAssessment"
+  },
+  {
+   "name": "ReasonNoAssessment",
+   "type": "esriFieldTypeString",
+   "alias": "ReasonNoAssessment",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "ReasonNoAssessment"
+  },
+  {
+   "name": "HasInfrasturctureInventory",
+   "type": "esriFieldTypeString",
+   "alias": "HasInfrasturctureInventory",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 3,
+   "defaultValue": null,
+   "modelName": "HasInfrasturctureInventory"
+  },
+  {
+   "name": "ReasonNoInventory",
+   "type": "esriFieldTypeString",
+   "alias": "ReasonNoInventory",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "ReasonNoInventory"
+  },
+  {
+   "name": "WaterQuality",
+   "type": "esriFieldTypeString",
+   "alias": "WaterQuality",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "WaterQuality"
+  },
+  {
+   "name": "WaterOdor",
+   "type": "esriFieldTypeString",
+   "alias": "WaterOdor",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "WaterOdor"
+  },
+  {
+   "name": "SedimentOdor",
+   "type": "esriFieldTypeString",
+   "alias": "SedimentOdor",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "SedimentOdor"
+  },
+  {
+   "name": "FishPresence",
+   "type": "esriFieldTypeString",
+   "alias": "FishPresence",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "FishPresence"
+  },
+  {
+   "name": "FishSize",
+   "type": "esriFieldTypeString",
+   "alias": "FishSize",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "FishSize"
+  },
+  {
+   "name": "AquaticPlantsAreaPercent",
+   "type": "esriFieldTypeString",
+   "alias": "AquaticPlantsAreaPercent",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "AquaticPlantsAreaPercent"
+  },
+  {
+   "name": "AquaticPlantsAttachment",
+   "type": "esriFieldTypeString",
+   "alias": "AquaticPlantsAttachment",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "AquaticPlantsAttachment"
+  },
+  {
+   "name": "AquaticPlantsLocation",
+   "type": "esriFieldTypeString",
+   "alias": "AquaticPlantsLocation",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "AquaticPlantsLocation"
+  },
+  {
+   "name": "SlimeAlgaeCover",
+   "type": "esriFieldTypeString",
+   "alias": "SlimeAlgaeCover",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "SlimeAlgaeCover"
+  },
+  {
+   "name": "SlimeAlgaeColor",
+   "type": "esriFieldTypeString",
+   "alias": "SlimeAlgaeColor",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "SlimeAlgaeColor"
+  },
+  {
+   "name": "FilamentousAlgaeCover",
+   "type": "esriFieldTypeString",
+   "alias": "FilamentousAlgaeCover",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "FilamentousAlgaeCover"
+  },
+  {
+   "name": "FilamentousAlgaeColor",
+   "type": "esriFieldTypeString",
+   "alias": "FilamentousAlgaeColor",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "FilamentousAlgaeColor"
+  },
+  {
+   "name": "FloatingAlgaeCover",
+   "type": "esriFieldTypeString",
+   "alias": "FloatingAlgaeCover",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "FloatingAlgaeCover"
+  },
+  {
+   "name": "FloatingAlgaeColor",
+   "type": "esriFieldTypeString",
+   "alias": "FloatingAlgaeColor",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "FloatingAlgaeColor"
+  },
+  {
+   "name": "OtherAlgae",
+   "type": "esriFieldTypeString",
+   "alias": "OtherAlgae",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "OtherAlgae"
+  },
+  {
+   "name": "BacteriaPresence",
+   "type": "esriFieldTypeString",
+   "alias": "BacteriaPresence",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "BacteriaPresence"
+  },
+  {
+   "name": "BacteriaCharacter",
+   "type": "esriFieldTypeString",
+   "alias": "BacteriaCharacter",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "BacteriaCharacter"
+  },
+  {
+   "name": "DominantLandUse",
+   "type": "esriFieldTypeString",
+   "alias": "DominantLandUse",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "DominantLandUse"
+  },
+  {
+   "name": "OtherLandUse",
+   "type": "esriFieldTypeString",
+   "alias": "OtherLandUse",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "OtherLandUse"
+  },
+  {
+   "name": "DominantRiparianVegetation",
+   "type": "esriFieldTypeString",
+   "alias": "DominantRiparianVegetation",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "DominantRiparianVegetation"
+  },
+  {
+   "name": "RiparianVegetationWidth",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "RiparianVegetationWidth",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "RiparianVegetationWidth"
+  },
+  {
+   "name": "BankStability1999",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "BankStability1999",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "BankStability1999"
+  },
+  {
+   "name": "BankStability",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "BankStability",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "BankStability"
+  },
+  {
+   "name": "InstreamHabitat",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "InstreamHabitat",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "InstreamHabitat"
+  },
+  {
+   "name": "EpifaunalSubstrate",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "EpifaunalSubstrate",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "EpifaunalSubstrate"
+  },
+  {
+   "name": "VelocityDepthDiversity",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "VelocityDepthDiversity",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "VelocityDepthDiversity"
+  },
+  {
+   "name": "PoolGlideEddyQuality",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "PoolGlideEddyQuality",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "PoolGlideEddyQuality"
+  },
+  {
+   "name": "RiffleRunQuality",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "RiffleRunQuality",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "RiffleRunQuality"
+  },
+  {
+   "name": "Embeddedness",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Embeddedness",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "Embeddedness"
+  },
+  {
+   "name": "ShadingPercent",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "ShadingPercent",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "ShadingPercent"
+  },
+  {
+   "name": "TrashRatingPercent",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "TrashRatingPercent",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "TrashRatingPercent"
+  },
+  {
+   "name": "MaxDepth",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "MaxDepth",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "MaxDepth"
+  },
+  {
+   "name": "Remote",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "Remote",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "Remote"
+  },
+  {
+   "name": "WoodyDebris",
+   "type": "esriFieldTypeSmallInteger",
+   "alias": "WoodyDebris",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "WoodyDebris"
+  },
+  {
+   "name": "WatershedArea",
+   "type": "esriFieldTypeDouble",
+   "alias": "WatershedArea",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "WatershedArea"
+  },
+  {
+   "name": "Comments",
+   "type": "esriFieldTypeString",
+   "alias": "Comments",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 255,
+   "defaultValue": null,
+   "modelName": "Comments"
+  },
+  {
+   "name": "MPHIScore",
+   "type": "esriFieldTypeDouble",
+   "alias": "MPHIScore",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "MPHIScore"
+  },
+  {
+   "name": "MPHICategory",
+   "type": "esriFieldTypeString",
+   "alias": "MPHICategory",
+   "domain": null,
+   "editable": true,
+   "nullable": true,
+   "length": 50,
+   "defaultValue": null,
+   "modelName": "MPHICategory"
+  },
+  {
+   "name": "Shape__Length",
+   "type": "esriFieldTypeDouble",
+   "alias": "Streams_Shape.STLength()",
+   "domain": null,
+   "editable": false,
+   "nullable": true,
+   "defaultValue": null,
+   "modelName": "Streams_Shape.STLength()",
+   "required": true
+  }
+ ],
+ "geometryField": {
+  "name": "Streams_Shape",
+  "type": "esriFieldTypeGeometry",
+  "alias": "Shape",
+  "domain": null,
+  "editable": false,
+  "nullable": true,
+  "defaultValue": null,
+  "modelName": "Shape"
+ },
+ "indexes": [
+  {
+   "name": "R1289_pk",
+   "isAscending": true,
+   "isUnique": true,
+   "description": "",
+   "fields": "OBJECTID"
+  },
+  {
+   "name": "S1255_idx",
+   "isAscending": true,
+   "isUnique": true,
+   "description": "",
+   "fields": "Streams_Shape"
+  }
+ ],
+ "datesInUnknownTimezone": false,
+ "dateFieldsTimeReference": {
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC",
+  "respectsDaylightSaving": false
+ },
+ "preferredTimeReference": null,
+ "types": [
+  {
+   "id": " ",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": " ",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": " ",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Ditch",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Ditch",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Ditch",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Culvert",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Culvert",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Culvert",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Connector",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Connector",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Connector",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Concrete",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Concrete",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Concrete",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Floodway",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Floodway",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Floodway",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Lake/Pond",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Lake/Pond",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Lake/Pond",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Main Stem",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Main Stem",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Main Stem",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Mainstem",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Mainstem",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Mainstem",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Not Assessed",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Not Assessed",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Not Assessed",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Other",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Other",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Other",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Perennial",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Perennial",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Perennial",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Perennial Mainstem",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Perennial Mainstem",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Perennial Mainstem",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Pipe",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Pipe",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Pipe",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Pond/Lake",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Pond/Lake",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Pond/Lake",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "SWM",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "SWM",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "SWM",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Single Stream (centerline)",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Single Stream (centerline)",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Single Stream (centerline)",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Stormdrain",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Stormdrain",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Stormdrain",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Tidal",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Tidal",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Tidal",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Underground",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Underground",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Underground",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Unknown",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Unknown",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Unknown",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Wetland",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Wetland",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Wetland",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Wetland/Marsh",
+   "name": "Perennial Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Wetland/Marsh",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Wetland/Marsh",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Ephemeral",
+   "name": "Intermittent and Ephemeral Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Ephemeral",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Ephemeral",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  },
+  {
+   "id": "Intermittent",
+   "name": "Intermittent and Ephemeral Streams",
+   "domains": {},
+   "templates": [
+    {
+     "name": "Intermittent",
+     "description": "",
+     "prototype": {
+      "attributes": {
+       "MPHICategory": null,
+       "MPHIScore": null,
+       "ReachID": null,
+       "TYPE": "Intermittent",
+       "WatershedI": null,
+       "Thred": null,
+       "Strahler": null,
+       "Name": null,
+       "ShedCode": null,
+       "FieldDate": null,
+       "Investigators": null,
+       "InvMethod": null,
+       "RecentWeather": null,
+       "CurrentWeather": null,
+       "FlowPresent": null,
+       "HasHabitatAssessment": null,
+       "ReasonNoAssessment": null,
+       "HasInfrasturctureInventory": null,
+       "ReasonNoInventory": null,
+       "WaterQuality": null,
+       "WaterOdor": null,
+       "SedimentOdor": null,
+       "FishPresence": null,
+       "FishSize": null,
+       "AquaticPlantsAreaPercent": null,
+       "AquaticPlantsAttachment": null,
+       "AquaticPlantsLocation": null,
+       "SlimeAlgaeCover": null,
+       "SlimeAlgaeColor": null,
+       "FilamentousAlgaeCover": null,
+       "FilamentousAlgaeColor": null,
+       "FloatingAlgaeCover": null,
+       "FloatingAlgaeColor": null,
+       "OtherAlgae": null,
+       "BacteriaPresence": null,
+       "BacteriaCharacter": null,
+       "DominantLandUse": null,
+       "OtherLandUse": null,
+       "DominantRiparianVegetation": null,
+       "RiparianVegetationWidth": null,
+       "BankStability1999": null,
+       "BankStability": null,
+       "InstreamHabitat": null,
+       "EpifaunalSubstrate": null,
+       "VelocityDepthDiversity": null,
+       "PoolGlideEddyQuality": null,
+       "RiffleRunQuality": null,
+       "Embeddedness": null,
+       "ShadingPercent": null,
+       "TrashRatingPercent": null,
+       "MaxDepth": null,
+       "Remote": null,
+       "WoodyDebris": null,
+       "WatershedArea": null,
+       "Comments": null
+      }
+     },
+     "drawingTool": "esriFeatureEditToolLine"
+    }
+   ]
+  }
+ ],
+ "templates": [],
+ "maxRecordCount": 4000,
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedExportFormats": "sqlite,filegdb,shapefile,csv,geojson",
+ "capabilities": "Query,Extract",
+ "useStandardizedQueries": true,
+ "bigIntegerRestrictedTo53Bits": true,
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAppend": true,
+ "supportedAppendFormats": "FILEGDB,PBF",
+ "standardMaxRecordCount": 8000,
+ "tileMaxRecordCount": 4000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "maxRecordCountFactor": 1,
+ "serviceItemId": "61cecdae74f7403794163a08be12c63d"
+}
